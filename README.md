@@ -1,4 +1,3 @@
-[README.md](https://github.com/user-attachments/files/29133463/README.md)
 # Encrypting-data-with-aws-kms
 Implementation of encryption-at-rest, key management, and least-privilege access controls using AWS KMS and DynamoDB.
 
