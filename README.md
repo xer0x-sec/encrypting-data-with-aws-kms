@@ -1,6 +1,3 @@
-# Encrypting-data-with-aws-kms
-Implementation of encryption-at-rest, key management, and least-privilege access controls using AWS KMS and DynamoDB.
-
 # Encrypt Data with AWS KMS
 
 **Project Link:** [View Project](http://learn.nextwork.org/projects/aws-security-kms)
